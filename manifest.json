@@ -1,0 +1,34 @@
+﻿{
+  "manifest_version": 3,
+  "name": "FastProxy VPN Online",
+  "short_name": "FastProxy",
+  "version": "18",
+  "minimum_chrome_version": "109.0.0.0",
+  "description": "Быстрый и безопасный прокси/VPN. Один клик — и вы онлайн.",
+  "action": {
+    "default_icon": {
+      "128": "icon-enabled.png"
+    },
+    "default_popup": "popup/popup.html",
+    "default_title": "FastProxy VPN Online"
+  },
+  "icons": {
+    "128": "icon-enabled.png"
+  },
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "permissions": [
+    "proxy",
+    "storage",
+    "unlimitedStorage",
+    "alarms",
+    "webRequest",
+    "webRequestAuthProvider",
+    "declarativeNetRequest",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
